@@ -40,6 +40,7 @@ Users and devices, LAN/Wi-Fi and VLANs, VPN, servers and backups, security. On s
 ## Contact
 
 - [synchro-sphere.com](https://synchro-sphere.com)
+- [LinkedIn](https://www.linkedin.com/company/synchro-sphere/)
 - info@synchro-sphere.com
 - +383 44 551 553
 
